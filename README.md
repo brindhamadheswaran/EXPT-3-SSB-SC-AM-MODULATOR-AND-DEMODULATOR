@@ -39,12 +39,17 @@ demodulation.
  If any Error, correct it in code and execute again 
  Verify the generated waveform using Tabulation and Model Waveform 
 # TABULATION 
+<img width="4080" height="2752" alt="WhatsApp Image 2026-12-28 at 5 40 57 PM" src="https://github.com/user-attachments/assets/372792dc-48c5-408d-95ce-3751bc963389" />
 
 
 # CALCULATION 
+<img width="2160" height="3840" alt="WhatsApp Image 2026-12-28 at 5 41 47 PM" src="https://github.com/user-attachments/assets/62562a73-7abb-4b68-89c8-d8983f550b10" />
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-28 at 5 41 56 PM" src="https://github.com/user-attachments/assets/29268d9f-458d-4e55-9784-757c337cbd98" />
 
 
 # MODEL GRAPH 
+<img width="1459" height="1600" alt="WhatsApp Image 2026-12-28 at 5 42 41 PM" src="https://github.com/user-attachments/assets/5f64b1a1-2c00-4f7d-a883-35b9013bfe66" />
 
 
 # RESULT
+<img width="1600" height="1369" alt="WhatsApp Image 2026-12-28 at 5 42 50 PM" src="https://github.com/user-attachments/assets/ef7ca55f-d6b5-4b56-a57f-03cf6df9f72f" />
