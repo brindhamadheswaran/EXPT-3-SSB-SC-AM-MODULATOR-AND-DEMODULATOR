@@ -53,3 +53,6 @@ demodulation.
 
 # RESULT
 <img width="1600" height="1369" alt="WhatsApp Image 2026-12-28 at 5 42 50 PM" src="https://github.com/user-attachments/assets/ef7ca55f-d6b5-4b56-a57f-03cf6df9f72f" />
+MARKS SPLITUP
+<img width="1600" height="561" alt="WhatsApp Image 2026-12-30 at 2 22 57 PM" src="https://github.com/user-attachments/assets/355d55ba-7ae0-4900-9dd6-416526bb16ad" />
+
